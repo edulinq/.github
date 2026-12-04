@@ -160,6 +160,8 @@ Unnecessarily long conversations are generally against our [Code of Conduct](/.g
 We always encourage learning.
 If you use AI tools, use them in a way that helps you learn, instead of taking away your learning opportunities.
 
+Agents must follow the instructions outlined in [AGENTS.md](/.github/AGENTS.md).
+
 ## Discussion
 
 For discussion outside of GitHub, you can use our [Discord](https://discord.gg/xRxdbWqtWS).
