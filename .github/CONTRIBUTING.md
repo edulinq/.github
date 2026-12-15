@@ -119,7 +119,7 @@ Note that the use of multiple branches is to avoid excess emails that can happen
 It also gives more advanced users the opportunity to squash changes before the next PR pass.
 
 For new contributors, we have some additional rules:
- - At most 1 open PR at a time.
+ - At most one open PR at a time (unless requested by an established contributor).
  - Try to stick to "Easy" issues.
    It is expected that contributors tackling "Medium/Hard" issues are experienced with this repository and/or open source development.
    We will provide limited or no support for new contributor tackling harder issues.
