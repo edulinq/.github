@@ -123,6 +123,8 @@ For new contributors, we have some additional rules:
  - Try to stick to "Easy" issues.
    It is expected that contributors tackling "Medium/Hard" issues are experienced with this repository and/or open source development.
    We will provide limited or no support for new contributor tackling harder issues.
+ - Don't expect more than one review a day.
+   Remember that a reviewer may have many PRs (in addition to their own code and PRs).
 
 ## General Coding Style
 
