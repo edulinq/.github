@@ -162,6 +162,11 @@ Unnecessarily long conversations are generally against our [Code of Conduct](/.g
 We always encourage learning.
 If you use AI tools, use them in a way that helps you learn, instead of taking away your learning opportunities.
 
+For a more complete set of guidelines to follow,
+we recommend using the [MDAnalysis AI-generated contributions policy](https://github.com/MDAnalysis/mdanalysis/blob/3ec0c1190db0ba2addca87a269b1fafeb2dae123/AI_POLICY.md).
+Although we do not explicitly enforce that policy,
+following the principles outlined there will all but guarantee your success when using AI tools with this project.
+
 Agents must follow the instructions outlined in [AGENTS.md](/.github/AGENTS.md).
 
 ## Discussion

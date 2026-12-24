@@ -75,3 +75,4 @@ Below are some resources that we consulted and took inspiration from when writin
  - https://www.debian.org/code_of_conduct
  - https://www.djangoproject.com/conduct/
  - https://www.freebsd.org/internal/code-of-conduct/
+ - https://www.mdanalysis.org/2026/12/21/new-AI-policy/
