@@ -88,6 +88,10 @@ but they are the type of thing that gets easier the more you do them.
    This quick, terse, and often familiar way to indicate precise changes.
    For example, a comment of `s/foo/bar/` will indicate that you should change an instance "foo" on this line to "bar".
 
+ - Good documentation is harder to write than good code.
+   When your PR includes documentation (e.g., augmenting the README or documenting a new API endpoint),
+   don't be surprised if your get more comments and iterations on documentation than you get on your actual code.
+
  - Take your time.
    Quality is strongly preferred over quantity.
 
