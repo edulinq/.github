@@ -58,6 +58,14 @@ but they are the type of thing that gets easier the more you do them.
  - Ensure that the description is sufficient, but concise.
    Overly long PR descriptions waste the reviewer's time.
 
+    - Remember that a rewview already has access to the diff of your code.
+      Don't use a PR description (or comments) to list changes in your code (we have diffs for that).
+      Description and PR-level comments are mainly for higher-level discussion.
+
+ - Make sure all tests/checks pass.
+   It is assumed that all tests should pass.
+   If for some reason you expect tests to fail, you should let your reviewer known why.
+
  - Keep in mind that PR comments are generally terse, but constructive.
    Try to read them with a positive outlook.
    Receiving criticism on code can be tough at first, it gets easier over time.
@@ -67,6 +75,7 @@ but they are the type of thing that gets easier the more you do them.
  - When you are ready for a new pass/re-review, make sure to explicitly let the reviewer know you are ready.
    Often the PR system (like GitHub) may send out messages for every commit, so it can be hard for a reviewer to tell when the code is ready.
    There will usually be a "Re-request Review" button you can use to indicate that you are ready for another pass.
+   When using a "Re-request Review" button, there is no need for a PR comment asking for another review, the button is enough.
 
  - Ensure that all comments are addressed before requesting another pass by a reviewer.
    If a comment has been fully addressed, resolve it (via the resolve button) without further comments.
