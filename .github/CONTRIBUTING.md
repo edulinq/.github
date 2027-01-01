@@ -13,7 +13,7 @@ All code and resources contributed to a project become owned by the project unde
 
 Make sure to familiarize yourself with our [Code of Conduct](/.github/CODE_OF_CONDUCT.md).
 
-## Reporting Issues
+## Reporting and Contributing to Issues
 
 To allow for flexibility when it comes to issue types and submission contexts,
 we do not have a strict template for reporting issues.
@@ -41,6 +41,9 @@ Try to follow this general guidance when submitting (or dealing with) issues:
    A PR is the best way to show others your interest in an issue.
    Conversely, if you clearly see someone working on an issue, don't try to "scoop" them.
    If it looks like an effort was abandoned, feel free to politely ask them or an admin if they are going forward with it.
+
+ - Issues are generally not for low-level technical discussion (although there are exceptions).
+   Low-level discussion is usually better left for PRs, where we can directly look at code.
 
 ## Submitting a PR
 
@@ -136,8 +139,15 @@ For new contributors, we have some additional rules:
  - Try to stick to "Easy" issues.
    It is expected that contributors tackling "Medium/Hard" issues are experienced with this repository and/or open source development.
    We will provide limited or no support for new contributor tackling harder issues.
- - Don't expect more than one review a day.
+ - Don't expect more than one review a day (one a week would be more standard for industry settings).
    Remember that a reviewer may have many PRs (in addition to their own code and PRs).
+ - Issues should generally be used for high-level discussion, not low-level technical discussion.
+   For lower-level discussion, a PR is best.
+   If you have questions about some low-level details about your code, showing/asking in a PR is often the best place.
+   Then you and your reviewer can reference actual code.
+   - Asking question like "should I do this ...?" in an issue is generally considered poor form,
+     and can be seen as you asking others to do your design work for you.
+     Whereas, showing how you did something in a PR and asking for feedback on it shows to reviewer that you are actively thinking about your design.
 
 ## General Coding Style
 
